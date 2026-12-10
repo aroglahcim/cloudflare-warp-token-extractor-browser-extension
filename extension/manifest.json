@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "WARP enrollment token to clipboard",
+  "version": "1.0.0",
+  "description": "On the Cloudflare Zero Trust enrollment success page, copies the com.cloudflare.warp:// token to the clipboard so it can be pasted into warp-cli on a headless server.",
+  "content_scripts": [
+    {
+      "matches": ["https://*.cloudflareaccess.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "permissions": ["clipboardWrite"]
+}
