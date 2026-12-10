@@ -6,6 +6,8 @@ step left is one paste into `warp-cli` on a headless server.
 
 Licensed under the [Mozilla Public License 2.0](./LICENSE).
 
+How to verify a build end to end: [TESTPLAN.md](./TESTPLAN.md).
+
 ## Why this exists
 
 To enroll a headless Linux box into a Cloudflare Zero Trust organisation you need
