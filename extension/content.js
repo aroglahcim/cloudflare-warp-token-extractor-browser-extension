@@ -12,7 +12,7 @@
   const TOKEN_PATTERN = /com\.cloudflare\.warp:\/\/[^\s"'<>`]+/;
   const HINT_PATTERN = /auth\?token=|[?&]token=/;
   const MAX_ATTEMPTS = 60; // 60 x 500 ms = 30 s of polling
-  const TOAST_ID = "warp-token-clipboard-toast";
+  const TOAST_ID = "warp-token-toast";
 
   let finished = false;
   let attempts = 0;
