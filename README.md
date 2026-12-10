@@ -4,7 +4,7 @@ Chrome extension (Manifest V3) that copies the Cloudflare WARP enrollment token
 from the Zero Trust enrollment success page to the clipboard, so the only manual
 step left is one paste into `warp-cli` on a headless server.
 
-Licensed under the [MIT License](./LICENSE).
+Licensed under the [Mozilla Public License 2.0](./LICENSE).
 
 ## Why this exists
 
