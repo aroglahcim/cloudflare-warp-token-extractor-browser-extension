@@ -108,6 +108,12 @@ That needs no browser at all, but requires root on the host, a writable
 `/var/lib/cloudflare-warp/`, and a policy that accepts a service identity. When
 that is not available, this extension is the shorter road.
 
+## Status
+
+Local only, not published yet. The intended home is
+`aroglahcim/cloudflare-warp-token-extractor-browser-extension` on GitHub;
+nothing has been pushed, and the extension is not on the Chrome Web Store.
+
 ## Repository layout
 
 ```
@@ -119,5 +125,5 @@ extension/
 Package it for manual distribution with:
 
 ```bash
-cd extension && zip -r ../warp-token-browser-extension.zip . -x '.*'
+cd extension && zip -r ../cloudflare-warp-token-extractor.zip . -x '.*'
 ```
